@@ -1,6 +1,6 @@
 cask "turnray" do
-  version "0.6.0"
-  sha256 "cde176bdde42dcea8a84eaa1eb63f5edcf2a5935f5fd285de474ae7ea03b47a3"
+  version "0.7.0"
+  sha256 "e2431155e3adf8c218f572ab931af66638ce803c5e4d627244fbdf14135cedbf"
 
   url "https://github.com/muleyuck/turnray/releases/download/v#{version}/turnray-#{version}.zip"
   name "turnray"
