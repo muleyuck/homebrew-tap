@@ -1,6 +1,6 @@
 cask "doctty" do
-  version "0.3.0"
-  sha256 "85603891f27410560db43a8c87f095d176db2cfe7c89203ada3e77fe86e46aa9"
+  version "0.4.0"
+  sha256 "cf7537f5a3c6f2d13df05c24717def8c2a901c3b762e29ad7f9528f0831caf73"
 
   url "https://github.com/muleyuck/doctty/releases/download/v#{version}/doctty-#{version}-macos-arm64.zip"
   name "doctty"
