@@ -1,7 +1,7 @@
 class Jqc < Formula
   desc "Query and edit JSON with comments (JSONC) using jq"
   homepage "https://github.com/muleyuck/jqc"
-  version "0.4.1"
+  version "0.4.3"
   license "MIT"
 
   depends_on "jq"
@@ -9,22 +9,22 @@ class Jqc < Formula
   on_macos do
     on_arm do
       url "https://github.com/muleyuck/jqc/releases/download/v#{version}/jqc-aarch64-apple-darwin.tar.xz"
-      sha256 "25e4b8e8f5766de01d5c41424190462240cbb8800fc2b2a2aeda614498e9d61c"
+      sha256 "5f8d8e96d36f10908d1e2839449e1ef23d88e55887627e538ad62c253db14dd9"
     end
     on_intel do
       url "https://github.com/muleyuck/jqc/releases/download/v#{version}/jqc-x86_64-apple-darwin.tar.xz"
-      sha256 "e40d35e0f160f406e508034af1a0401e7612589c64020dc8f79c274eda67159a"
+      sha256 "994a4729cda44eb975655367b2483afbedfe40cf4a228db4dc6259ed773ff603"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/muleyuck/jqc/releases/download/v#{version}/jqc-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0cda0cc0679ef6f9907191825f9a4b646c2b4c12d59dc1aae7e04d80c7e43d47"
+      sha256 "521702404ab0daceca99d3e0d02aab02d4b67b474e7dcc63accecddd2df7da6a"
     end
     on_intel do
       url "https://github.com/muleyuck/jqc/releases/download/v#{version}/jqc-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ef2f83614b53bb403cd7ba68143075e4b5e7273a9b896a26b0a25cc9b4df389a"
+      sha256 "c780cd9145d8911722e00e266c0932d1dc7a0f6d799263512ae2e1b777536d61"
     end
   end
 
